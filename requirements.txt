@@ -1,0 +1,8 @@
+streamlit
+apify-client
+google-generativeai
+pandas
+openpyxl
+requests
+beautifulsoup4
+python-dotenv

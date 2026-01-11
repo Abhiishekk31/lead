@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Python compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Scraper data
+data/leads.xlsx
+
+# Mac OS
+.DS_Store
+
+# Streamlit
+.streamlit/
